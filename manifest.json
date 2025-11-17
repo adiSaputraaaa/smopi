@@ -1,0 +1,9 @@
+"content_scripts": [
+  {
+    "matches": ["https://smopi.info/*"],
+    "js": ["contents/smopi.ts"],
+    "run_at": "document_idle",
+    "all_frames": false
+  }
+],
+"permissions": ["tabs", "activeTab", "scripting"]
